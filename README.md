@@ -23,3 +23,5 @@ Sobre mim
 Estudante de tecnologia com experiência em suporte de TI, redes e manutenção
 de computadores, atualmente explorando desenvolvimento web e IA.
 
+link GitHub Pages
+https://cav-vic.github.io/Projeto---King-Burguer--mersDev/
